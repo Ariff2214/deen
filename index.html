@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>தீன் ஜுவல்லர்ஸ்</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- html2canvas -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- INPUT PANEL -->
+    <div class="panel">
+        <h2>💎 Rate Update</h2>
+
+        <input id="dateInput" placeholder="தேதி">
+        <input id="goldInput" placeholder="தங்கம் rate">
+        <input id="silverInput" placeholder="வெள்ளி rate">
+
+        <button onclick="updateData()">Update</button>
+        <button onclick="downloadImage()">Download</button>
+    </div>
+
+    <!-- POSTER -->
+    <div class="card" id="card">
+
+        <div class="bg"></div>
+
+        <div class="content">
+
+            <h1 class="shop-title">தீன் ஜுவல்லர்ஸ்</h1>
+
+            <div class="date" id="date">தேதி: 21-04-2026</div>
+
+            <div class="box gold" id="gold">
+                தங்கம் 1g : ₹ 14500
+            </div>
+
+            <div class="box silver" id="silver">
+                வெள்ளி 1g : ₹ 280
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

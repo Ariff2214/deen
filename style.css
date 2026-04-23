@@ -1,0 +1,145 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:'Noto Serif Tamil', serif;
+    background: radial-gradient(circle at top,#2b1d0e,#120c05);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    color:white;
+}
+
+/* LAYOUT */
+.container{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* PANEL */
+.panel{
+    background:#1a1208;
+    padding:25px;
+    border-radius:15px;
+    width:280px;
+    box-shadow:0 0 20px rgba(255,215,0,0.2);
+}
+
+.panel h2{
+    text-align:center;
+    color:#FFD700;
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    margin:8px 0;
+    padding:10px;
+    border-radius:8px;
+    border:none;
+}
+
+button{
+    width:100%;
+    margin-top:10px;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:nth-child(4){
+    background:linear-gradient(#FFD700,#b8860b);
+}
+
+button:nth-child(5){
+    background:black;
+    color:#FFD700;
+    border:1px solid gold;
+}
+
+/* CARD */
+.card{
+    width:360px;
+    height:640px;
+    border-radius:25px;
+    overflow:hidden;
+    position:relative;
+    border:2px solid rgba(255,215,0,0.6);
+
+    box-shadow:
+    0 0 30px rgba(255,215,0,0.4),
+    inset 0 0 20px rgba(255,215,0,0.1);
+}
+
+/* BACKGROUND */
+.bg{
+    position:absolute;
+    width:100%;
+    height:100%;
+
+    background-image:url("https://images.unsplash.com/photo-1601121141461-9d6647bca1ed");
+    background-size:cover;
+    background-position:center;
+
+    transform:scale(1.1);
+    filter:blur(6px) brightness(0.5);
+}
+
+/* CONTENT */
+.content{
+    position:absolute;
+    inset:20px;
+    border-radius:20px;
+    border:1px solid rgba(255,215,0,0.4);
+    background:rgba(0,0,0,0.6);
+    padding:20px;
+    text-align:center;
+}
+
+/* TITLE */
+.shop-title{
+    font-size:32px;
+
+    background:linear-gradient(90deg,#FFD700,#ffcc70,#FFD700);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:0 0 15px rgba(255,215,0,0.6);
+}
+
+/* DATE */
+.date{
+    margin:20px 0;
+    color:#FFD700;
+}
+
+/* BOX */
+.box{
+    margin:15px 0;
+    padding:15px;
+    border-radius:15px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* GOLD */
+.gold{
+    background:linear-gradient(135deg,#5a3e1b,#2c1b0d);
+    border:1px solid gold;
+    box-shadow:0 0 15px rgba(255,215,0,0.3);
+}
+
+/* SILVER */
+.silver{
+    background:linear-gradient(135deg,#666,#333);
+    border:1px solid #ccc;
+    box-shadow:0 0 10px rgba(255,255,255,0.2);
+}
